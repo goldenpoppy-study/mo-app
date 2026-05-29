@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: mo-app
+  description: Service mo-app created using Backstage software template
+  annotations:
+    #du an duoc day len github, backstage se dua vao day de lay ma nguon
+    github.com/project-slug: /mo-app
+spec:
+  type: service
+  lifecycle: production
+  owner: 
